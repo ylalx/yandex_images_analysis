@@ -1,0 +1,6 @@
+pandas
+pandasql
+pymorphy3
+pymorphy3-dicts-ru
+matplotlib
+seaborn
